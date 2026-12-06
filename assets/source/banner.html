@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Banner</title>
+<style>
+  :root {
+    --bg-a: #06140f;
+    --bg-b: #0c2f24;
+    --accent: #e8b923;
+    --accent-soft: #fff1b8;
+    --text: #ffffff;
+    --muted: #b9cfc4;
+    --glow: rgba(232, 185, 35, 0.16);
+    --glow-2: rgba(179, 18, 43, 0.28);
+  }
+
+  html[data-theme="default"] {
+    --bg-a: #0a1220;
+    --bg-b: #12304a;
+    --accent: #38bdf8;
+    --accent-soft: #bae6fd;
+    --muted: #b6c7d8;
+    --glow: rgba(56, 189, 248, 0.18);
+    --glow-2: rgba(99, 102, 241, 0.22);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: transparent; }
+
+  .banner {
+    position: relative;
+    width: 1200px;
+    height: 320px;
+    border-radius: 22px;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 88% 20%, var(--glow), transparent 55%),
+      radial-gradient(circle at 0% 100%, var(--glow-2), transparent 50%),
+      linear-gradient(120deg, var(--bg-a), var(--bg-b));
+    font-family: "Poppins", system-ui, sans-serif;
+    color: var(--text);
+  }
+
+  .banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1.4px);
+    background-size: 22px 22px;
+  }
+
+  .frame {
+    position: absolute;
+    inset: 12px;
+    border: 1px solid color-mix(in srgb, var(--accent) 38%, transparent);
+    border-radius: 14px;
+  }
+
+  .snow span {
+    position: absolute;
+    border-radius: 50%;
+    background: #fff;
+  }
+
+  .copy {
+    position: absolute;
+    left: 70px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 660px;
+  }
+
+  .eyebrow {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .name {
+    margin-top: 12px;
+    font-family: "Lora", Georgia, serif;
+    font-size: 66px;
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.01em;
+  }
+
+  .rule {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0 16px;
+  }
+
+  .rule i {
+    display: block;
+    height: 2px;
+    width: 64px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .rule b {
+    width: 9px;
+    height: 9px;
+    background: var(--accent);
+    clip-path: polygon(50% 0, 62% 38%, 100% 38%, 69% 60%, 80% 100%, 50% 75%, 20% 100%, 31% 60%, 0 38%, 38% 38%);
+  }
+
+  .role {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--accent-soft);
+  }
+
+  .meta {
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .photo {
+    position: absolute;
+    top: 70px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 0 7px rgba(255, 255, 255, 0.06), 0 14px 30px rgba(0, 0, 0, 0.45);
+    background-size: cover;
+    background-position: center;
+  }
+
+  .photo.one { left: 790px; background-image: url("photo-1.jpg"); }
+  .photo.two { left: 960px; background-image: url("photo-2.jpg"); }
+
+  .star {
+    position: absolute;
+    background: var(--accent);
+    clip-path: polygon(50% 0, 62% 38%, 100% 38%, 69% 60%, 80% 100%, 50% 75%, 20% 100%, 31% 60%, 0 38%, 38% 38%);
+  }
+
+  html[data-theme="default"] .snow,
+  html[data-theme="default"] .star { display: none; }
+</style>
+</head>
+<body>
+  <div class="banner" id="banner">
+    <div class="snow" id="snow"></div>
+    <div class="frame"></div>
+
+    <div class="copy">
+      <p class="eyebrow" id="eyebrow">Selamat Natal &amp; Tahun Baru</p>
+      <h1 class="name">Rimma Nababan</h1>
+      <div class="rule"><i></i><b></b></div>
+      <p class="role">Web &amp; Desktop Developer &nbsp;·&nbsp; GIS &nbsp;·&nbsp; UI/UX</p>
+      <p class="meta">Teknologi Informasi, Universitas Sumatera Utara</p>
+    </div>
+
+    <div class="photo one"></div>
+    <div class="photo two"></div>
+
+    <span class="star" style="left:740px; top:60px; width:14px; height:14px"></span>
+    <span class="star" style="left:1160px; top:52px; width:10px; height:10px; opacity:.8"></span>
+    <span class="star" style="left:1150px; top:262px; width:12px; height:12px; opacity:.9"></span>
+  </div>
+
+  <script>
+    (function () {
+      var theme = new URLSearchParams(location.search).get('theme') || 'christmas';
+      document.documentElement.dataset.theme = theme;
+      if (theme === 'default') {
+        document.getElementById('eyebrow').textContent = 'Halo, saya';
+        return;
+      }
+      var seed = 7;
+      function rand() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+      var holder = document.getElementById('snow');
+      for (var i = 0; i < 70; i++) {
+        var s = document.createElement('span');
+        var size = [1.5, 2, 2.5, 3.2][Math.floor(rand() * 4)];
+        s.style.width = s.style.height = size + 'px';
+        s.style.left = (rand() * 1200) + 'px';
+        s.style.top = (rand() * 320) + 'px';
+        s.style.opacity = (0.2 + rand() * 0.55).toFixed(2);
+        holder.appendChild(s);
+      }
+    })();
+  </script>
+</body>
+</html>
