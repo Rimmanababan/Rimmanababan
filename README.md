@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Rimmanababan/Rimmanababan/main/assets/banner.png" alt="Rimma Nababan" width="100%">
+  <img src="https://raw.githubusercontent.com/Rimmanababan/Rimmanababan/main/banner.png" alt="Rimma Nababan" width="100%">
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@ Publikasi dan Dokumentasi (Pubdok)
 
 <p align="center">
   <a href="https://rimmanababan.github.io/Rimmanababan/">
-    <img src="https://raw.githubusercontent.com/Rimmanababan/Rimmanababan/main/assets/game-preview.png" alt="Tangkap Hadiah, game sederhana" width="260">
+    <img src="https://raw.githubusercontent.com/Rimmanababan/Rimmanababan/main/game-preview.png" alt="Tangkap Hadiah, game sederhana" width="260">
   </a>
 </p>
 
@@ -82,5 +82,5 @@ Publikasi dan Dokumentasi (Pubdok)
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Rimmanababan/Rimmanababan/main/assets/footer.png" alt="Terima kasih sudah berkunjung" width="100%">
+  <img src="https://raw.githubusercontent.com/Rimmanababan/Rimmanababan/main/footer.png" alt="Terima kasih sudah berkunjung" width="100%">
 </p>
