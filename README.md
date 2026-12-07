@@ -48,7 +48,6 @@ Publikasi dan Dokumentasi (Pubdok)
 </p>
 
 <p align="center">
-  <strong>Tangkap Hadiah</strong> adalah game sederhana yang dibuat dengan HTML, CSS, dan JavaScript.<br>
   <a href="https://rimmanababan.github.io/Rimmanababan/">Mainkan sekarang</a>
 </p>
 
