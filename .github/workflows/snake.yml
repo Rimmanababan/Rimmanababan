@@ -1,3 +1,4 @@
+
 name: Generate Snake
 
 on:
@@ -18,8 +19,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#5B3D22&color_dots=#F3E7D3,#EBD5A8,#E8C88F,#E8B04A,#C9A064
-            dist/github-snake-dark.svg?color_snake=#E8B04A&color_dots=#2B1D10,#4A3318,#7A5A36,#C9A064,#E8B04A
+            dist/github-snake.svg?color_snake=#35543B&color_dots=#F5F0E6,#DCE5D3,#A9B99A,#788B68,#D6B66A
+            dist/github-snake-dark.svg?color_snake=#E8DCC5&color_dots=#17251C,#26382A,#3F5942,#788B68,#D6B66A
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
