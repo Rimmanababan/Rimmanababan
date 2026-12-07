@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Banner</title>
+<style>
+  :root {
+    --bg-a: #0a0f1c;
+    --bg-b: #111b30;
+    --bg-c: #182646;
+    --accent: #c9a96e;
+    --accent-soft: #e8d9b5;
+    --text: #ffffff;
+    --muted: #a8b3c7;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: transparent; }
+
+  .banner {
+    position: relative;
+    width: 1200px;
+    height: 320px;
+    border-radius: 22px;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 90% 15%, rgba(201, 169, 110, 0.14), transparent 55%),
+      radial-gradient(circle at 0% 100%, rgba(70, 100, 170, 0.22), transparent 55%),
+      linear-gradient(120deg, var(--bg-a), var(--bg-b) 55%, var(--bg-c));
+    font-family: "Poppins", system-ui, sans-serif;
+    color: var(--text);
+  }
+
+  .banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1.4px);
+    background-size: 22px 22px;
+  }
+
+  .frame {
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(201, 169, 110, 0.32);
+    border-radius: 14px;
+  }
+
+  .copy {
+    position: absolute;
+    left: 70px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 660px;
+  }
+
+  .eyebrow {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .name {
+    margin-top: 12px;
+    font-family: "Lora", Georgia, serif;
+    font-size: 66px;
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.01em;
+  }
+
+  .rule {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0 16px;
+  }
+
+  .rule i {
+    display: block;
+    height: 2px;
+    width: 64px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .rule b {
+    display: block;
+    width: 7px;
+    height: 7px;
+    background: var(--accent);
+    transform: rotate(45deg);
+  }
+
+  .role {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--accent-soft);
+  }
+
+  .meta {
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .photo {
+    position: absolute;
+    top: 70px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 0 7px rgba(255, 255, 255, 0.05), 0 14px 30px rgba(0, 0, 0, 0.5);
+    background-size: cover;
+    background-position: center;
+  }
+
+  .photo.one { left: 790px; background-image: url("photo-1.jpg"); }
+  .photo.two { left: 960px; background-image: url("photo-2.jpg"); }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="frame"></div>
+
+    <div class="copy">
+      <p class="eyebrow">Halo, saya</p>
+      <h1 class="name">Rimma Nababan</h1>
+      <div class="rule"><i></i><b></b></div>
+      <p class="role">Web &amp; Desktop Developer &nbsp;·&nbsp; GIS &nbsp;·&nbsp; UI/UX</p>
+      <p class="meta">Teknologi Informasi, Universitas Sumatera Utara</p>
+    </div>
+
+    <div class="photo one"></div>
+    <div class="photo two"></div>
+  </div>
+</body>
+</html>
