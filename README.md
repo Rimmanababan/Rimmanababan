@@ -20,7 +20,7 @@ Mahasiswa yang berfokus pada pengembangan aplikasi web dan desktop, serta Sistem
 ## Pendidikan
 
 **Universitas Sumatera Utara (USU)**  
-Teknologi Informasi, 2024 – 2027
+Teknik Informatika, 2024 – 2027
 
 ## Organisasi dan Pengalaman
 
